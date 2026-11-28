@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bureau for Strategic Insight (BSI) — études stratégiques, investigations spécialisées et conseil stratégique.">
+  <meta name="theme-color" content="#102744">
+  <title>Bureau for Strategic Insight | BSI</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--navy:#102744;--blue:#1e4772;--gold:#c5a66a;--ink:#172638;--muted:#617084;--paper:#f5f7fa;--white:#fff;--line:#e3e8ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit}.container{width:min(1120px,92%);margin:auto}.topbar{background:var(--navy);color:#dce5ef;font-size:.86rem;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.08em;color:var(--navy)}
+    .brand img{width:48px;height:48px;object-fit:contain}.brand small{display:block;font-size:.65rem;letter-spacing:.16em;color:var(--muted);font-weight:600}
+    nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.91rem;font-weight:600;color:#33465d}nav a:hover{color:#a17d3e}
+    .lang{border:1px solid #cbd5e1;background:#fff;border-radius:5px;padding:8px 12px;font-weight:700;color:var(--navy);cursor:pointer}
+    .hero{background:linear-gradient(115deg,rgba(12,33,58,.97),rgba(25,65,103,.91)),radial-gradient(circle at 80% 20%,#496887,transparent 40%);color:#fff;padding:112px 0 104px}
+    .eyebrow{color:#dfc58f;text-transform:uppercase;letter-spacing:.19em;font-size:.78rem;font-weight:700}.hero h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.08;max-width:850px;margin:18px 0 22px;letter-spacing:-.035em}.hero p{font-size:1.15rem;color:#e0e8f0;max-width:720px;margin:0 0 32px}
+    .btn{display:inline-block;background:var(--gold);color:#132a45;padding:13px 22px;border-radius:4px;text-decoration:none;font-weight:800}.btn.outline{background:transparent;border:1px solid #b9c8d8;color:#fff;margin-left:10px}
+    section{padding:82px 0}.section-soft{background:var(--paper)}.section-head{max-width:760px;margin-bottom:38px}.section-head .eyebrow{color:#a17d3e}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;color:var(--navy);margin:10px 0 14px}.section-head p{color:var(--muted);font-size:1.06rem}
+    .two{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}.statement{background:var(--navy);color:white;padding:36px;border-left:4px solid var(--gold);font-size:1.35rem;line-height:1.5}.statement span{display:block;color:#dfc58f;font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{border:1px solid var(--line);padding:28px;background:#fff;border-radius:5px;min-height:240px}.number{color:#b08d50;font-weight:800;letter-spacing:.1em}.card h3{color:var(--navy);font-size:1.23rem;line-height:1.3;margin:14px 0}.card p{color:var(--muted);margin:0}
+    .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.benefit{padding:22px;background:white;border:1px solid var(--line);border-radius:4px}.benefit h3{margin:0 0 6px;color:var(--navy)}.benefit p{margin:0;color:var(--muted)}
+    .clients{display:flex;flex-wrap:wrap;gap:12px}.clients span{padding:12px 17px;border:1px solid #d5dde7;background:#fff;color:#344a62;border-radius:3px;font-weight:600}
+    .leadership{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.person{padding:26px;border-top:3px solid var(--gold);background:#fff;box-shadow:0 8px 28px rgba(16,39,68,.06)}.person h3{margin:0;color:var(--navy);font-size:1.25rem}.person p{margin:5px 0 0;color:var(--muted)}
+    .docs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.doc{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px;background:#fff;border:1px solid var(--line);text-decoration:none;border-radius:4px}.doc strong{display:block;color:var(--navy)}.doc small{color:var(--muted)}.doc b{color:#a17d3e;white-space:nowrap}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d6e0eb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-box{padding:26px;border:1px solid rgba(255,255,255,.2)}.contact-box h3{color:#dfc58f;margin-top:0}.contact a{color:#fff;text-decoration:none}.contact a:hover{text-decoration:underline}
+    footer{background:#0a1c30;color:#bdc9d6;padding:24px 0;font-size:.86rem}footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:850px){.nav{align-items:flex-start;padding:14px 0;flex-direction:column}.nav nav{gap:13px}.two{grid-template-columns:1fr;gap:28px}.cards{grid-template-columns:1fr}.hero{padding:78px 0}.docs{grid-template-columns:1fr}}
+    @media(max-width:560px){.topbar .container{display:block}.topbar span{display:block}.nav nav{font-size:.85rem}.hero h1{font-size:2.55rem}.btn.outline{margin:10px 0 0}.benefits,.leadership,.contact-grid{grid-template-columns:1fr}section{padding:62px 0}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Rabat, Royaume du Maroc</span><span>Independent insight · Strategic perspective · Action-oriented advice</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><img src="assets/logo.svg" alt="Logo BSI"><span>BSI<small>BUREAU FOR STRATEGIC INSIGHT</small></span></a>
+      <nav aria-label="Navigation principale">
+        <a href="#about" data-fr="À propos" data-en="About">À propos</a>
+        <a href="#pillars" data-fr="Nos expertises" data-en="Expertise">Nos expertises</a>
+        <a href="#approach" data-fr="Notre approche" data-en="Our approach">Notre approche</a>
+        <a href="#leadership" data-fr="Direction" data-en="Leadership">Direction</a>
+        <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+        <button class="lang" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow" data-fr="Bureau for Strategic Insight" data-en="Bureau for Strategic Insight">Bureau for Strategic Insight</div>
+        <h1 data-fr="Comprendre les enjeux. Éclairer les décisions. Agir avec discernement." data-en="Understand the stakes. Inform decisions. Act with insight.">Comprendre les enjeux. Éclairer les décisions. Agir avec discernement.</h1>
+        <p data-fr="Le BSI accompagne les acteurs publics et privés dans l’analyse des environnements complexes, l’identification des risques et la construction de réponses stratégiques adaptées." data-en="BSI supports public and private stakeholders in analysing complex environments, identifying risks and shaping tailored strategic responses.">Le BSI accompagne les acteurs publics et privés dans l’analyse des environnements complexes, l’identification des risques et la construction de réponses stratégiques adaptées.</p>
+        <a class="btn" href="#about" data-fr="Découvrir le BSI" data-en="Discover BSI">Découvrir le BSI</a>
+        <a class="btn outline" href="#contact" data-fr="Nous contacter" data-en="Contact us">Nous contacter</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container two">
+        <div>
+          <div class="section-head">
+            <div class="eyebrow" data-fr="Qui sommes-nous ?" data-en="Who we are">Qui sommes-nous ?</div>
+            <h2 data-fr="Un regard indépendant au service de décisions éclairées" data-en="Independent insight for better-informed decisions">Un regard indépendant au service de décisions éclairées</h2>
+            <p data-fr="Le Bureau for Strategic Insight (BSI) est une structure indépendante dédiée à l’analyse stratégique, à la compréhension des risques et à l’accompagnement de la décision. Il mobilise une approche pluridisciplinaire, une connaissance du terrain et des partenariats de confiance." data-en="The Bureau for Strategic Insight (BSI) is an independent organisation dedicated to strategic analysis, risk understanding and decision support. It combines multidisciplinary expertise, local knowledge and trusted partnerships.">Le Bureau for Strategic Insight (BSI) est une structure indépendante dédiée à l’analyse stratégique, à la compréhension des risques et à l’accompagnement de la décision. Il mobilise une approche pluridisciplinaire, une connaissance du terrain et des partenariats de confiance.</p>
+          </div>
+        </div>
+        <div class="statement"><span data-fr="Notre ambition" data-en="Our ambition">Notre ambition</span><div data-fr="Transformer l’information en compréhension, et la compréhension en capacité d’action." data-en="Turn information into understanding, and understanding into the capacity to act.">Transformer l’information en compréhension, et la compréhension en capacité d’action.</div></div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="vision">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-fr="Notre vision" data-en="Our vision">Notre vision</div>
+          <h2 data-fr="Anticiper les évolutions, éclairer les choix" data-en="Anticipate change, inform choices">Anticiper les évolutions, éclairer les choix</h2>
+          <p data-fr="Dans un environnement marqué par des transformations rapides et des interdépendances croissantes, le BSI aide ses partenaires à mieux lire les dynamiques, à évaluer les implications et à agir avec méthode." data-en="In an environment shaped by rapid change and growing interdependence, BSI helps partners read emerging dynamics, assess implications and act methodically.">Dans un environnement marqué par des transformations rapides et des interdépendances croissantes, le BSI aide ses partenaires à mieux lire les dynamiques, à évaluer les implications et à agir avec méthode.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pillars">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-fr="Nos domaines d’intervention" data-en="Our areas of work">Nos domaines d’intervention</div>
+          <h2 data-fr="Trois piliers complémentaires" data-en="Three complementary pillars">Trois piliers complémentaires</h2>
+          <p data-fr="Des compétences mobilisées selon les besoins et les enjeux propres à chaque mission." data-en="Expertise tailored to the needs and challenges of each assignment.">Des compétences mobilisées selon les besoins et les enjeux propres à chaque mission.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="number">01 / RESEARCH</div><h3 data-fr="Études et recherches stratégiques" data-en="Strategic Studies & Research">Études et recherches stratégiques</h3><p data-fr="Analyses géopolitiques, économiques et sécuritaires, veille stratégique, études de contexte et notes d’aide à la décision." data-en="Geopolitical, economic and security analysis, strategic monitoring, context studies and decision-support briefs.">Analyses géopolitiques, économiques et sécuritaires, veille stratégique, études de contexte et notes d’aide à la décision.</p></article>
+          <article class="card"><div class="number">02 / INVESTIGATIONS</div><h3 data-fr="Investigations spécialisées et audits de sécurité" data-en="Specialized Investigations & Security Audits">Investigations spécialisées et audits de sécurité</h3><p data-fr="Évaluation des risques, due diligence, diagnostics de sûreté et investigations adaptées au cadre légal et aux besoins du client." data-en="Risk assessment, due diligence, security diagnostics and investigations tailored to legal requirements and client needs.">Évaluation des risques, due diligence, diagnostics de sûreté et investigations adaptées au cadre légal et aux besoins du client.</p></article>
+          <article class="card"><div class="number">03 / ADVISORY</div><h3 data-fr="Conseil stratégique aux investisseurs, institutions et États" data-en="Strategic Advisory for Investors, Institutions & States">Conseil stratégique aux investisseurs, institutions et États</h3><p data-fr="Accompagnement stratégique, analyse d’opportunités, conseil en environnement complexe et appui à la planification." data-en="Strategic support, opportunity analysis, advice in complex environments and planning assistance.">Accompagnement stratégique, analyse d’opportunités, conseil en environnement complexe et appui à la planification.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="approach">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow" data-fr="Notre valeur ajoutée" data-en="Our added value">Notre valeur ajoutée</div>
+          <h2 data-fr="Une expertise conçue pour être utile" data-en="Expertise designed to be useful">Une expertise conçue pour être utile</h2>
+        </div>
+        <div class="benefits">
+          <article class="benefit"><h3 data-fr="Expertise pluridisciplinaire" data-en="Multidisciplinary expertise">Expertise pluridisciplinaire</h3><p data-fr="Croiser les compétences et les perspectives pour saisir la complexité des enjeux." data-en="Combining skills and perspectives to understand complex challenges.">Croiser les compétences et les perspectives pour saisir la complexité des enjeux.</p></article>
+          <article class="benefit"><h3 data-fr="Présence terrain et réseau local" data-en="Ground presence and local network">Présence terrain et réseau local</h3><p data-fr="S’appuyer sur la connaissance des contextes et des réalités locales." data-en="Drawing on knowledge of local contexts and realities.">S’appuyer sur la connaissance des contextes et des réalités locales.</p></article>
+          <article class="benefit"><h3 data-fr="Partenariats de confiance" data-en="Trusted partnerships">Partenariats de confiance</h3><p data-fr="Développer des collaborations adaptées à chaque environnement et à chaque mission." data-en="Building collaborations suited to each environment and assignment.">Développer des collaborations adaptées à chaque environnement et à chaque mission.</p></article>
+          <article class="benefit"><h3 data-fr="Livrables orientés vers l’action" data-en="Action-oriented deliverables">Livrables orientés vers l’action</h3><p data-fr="Produire des analyses claires, opérationnelles et directement mobilisables." data-en="Delivering clear, practical analysis that can be put to use.">Produire des analyses claires, opérationnelles et directement mobilisables.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-fr="Nos interlocuteurs" data-en="Who we work with">Nos interlocuteurs</div><h2 data-fr="Auprès des acteurs qui façonnent les décisions" data-en="Supporting those who shape decisions">Auprès des acteurs qui façonnent les décisions</h2></div>
+        <div class="clients"><span data-fr="Investisseurs" data-en="Investors">Investisseurs</span><span data-fr="Entreprises" data-en="Businesses">Entreprises</span><span data-fr="Institutions" data-en="Institutions">Institutions</span><span data-fr="Organisations" data-en="Organisations">Organisations</span><span data-fr="Acteurs publics" data-en="Public stakeholders">Acteurs publics</span></div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="leadership">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-fr="Gouvernance" data-en="Governance">Gouvernance</div><h2 data-fr="Une direction conjointe" data-en="Joint leadership">Une direction conjointe</h2><p data-fr="Le BSI est dirigé par ses deux co-présidents." data-en="BSI is led by its two co-presidents.">Le BSI est dirigé par ses deux co-présidents.</p></div>
+        <div class="leadership">
+          <article class="person"><h3>Amine Krichel</h3><p data-fr="Co-président" data-en="Co-President">Co-président</p></article>
+          <article class="person"><h3>Soufiane El Hamdi</h3><p data-fr="Co-président" data-en="Co-President">Co-président</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-fr="Documentation" data-en="Documents">Documentation</div><h2 data-fr="Présentation institutionnelle" data-en="Institutional presentation">Présentation institutionnelle</h2><p data-fr="Consultez ou téléchargez la présentation du Bureau for Strategic Insight." data-en="Read or download the Bureau for Strategic Insight presentation.">Consultez ou téléchargez la présentation du Bureau for Strategic Insight.</p></div>
+        <div class="docs">
+          <a class="doc" href="documents/BSI_Presentation_FR.pdf" target="_blank" rel="noopener"><span><strong>Présentation BSI — Français</strong><small>Document PDF</small></span><b data-fr="Ouvrir ↗" data-en="Open ↗">Ouvrir ↗</b></a>
+          <a class="doc" href="documents/BSI_Presentation_EN.pdf" target="_blank" rel="noopener"><span><strong>BSI Presentation — English</strong><small>PDF document</small></span><b data-fr="Ouvrir ↗" data-en="Open ↗">Ouvrir ↗</b></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-fr="Entrer en relation" data-en="Get in touch">Entrer en relation</div><h2 data-fr="Échangeons sur vos enjeux stratégiques" data-en="Let's discuss your strategic priorities">Échangeons sur vos enjeux stratégiques</h2><p data-fr="Pour toute demande d’information ou de collaboration, contactez le Bureau for Strategic Insight." data-en="For information or collaboration enquiries, contact the Bureau for Strategic Insight.">Pour toute demande d’information ou de collaboration, contactez le Bureau for Strategic Insight.</p></div>
+        <div class="contact-grid">
+          <div class="contact-box"><h3 data-fr="Coordonnées" data-en="Contact details">Coordonnées</h3><p>Rabat, Maroc</p><p><a href="mailto:bsi-international@proton.me">bsi-international@proton.me</a></p><p><a href="mailto:elhamdi.soufiane@proton.me">elhamdi.soufiane@proton.me</a></p></div>
+          <div class="contact-box"><h3 data-fr="Bureau for Strategic Insight" data-en="Bureau for Strategic Insight">Bureau for Strategic Insight</h3><p data-fr="Analyse indépendante. Conseil stratégique. Perspective internationale." data-en="Independent analysis. Strategic advice. International perspective.">Analyse indépendante. Conseil stratégique. Perspective internationale.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><span>© <span id="year"></span> Bureau for Strategic Insight (BSI)</span><span data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></div></footer>
+  <script>
+    (function(){
+      const toggle=document.getElementById('languageToggle');
+      let lang='fr';
+      function setLanguage(next){
+        lang=next;
+        document.documentElement.lang=lang;
+        document.querySelectorAll('[data-fr][data-en]').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});
+        toggle.textContent=lang==='fr'?'EN':'FR';
+      }
+      toggle.addEventListener('click',()=>setLanguage(lang==='fr'?'en':'fr'));
+      document.getElementById('year').textContent=new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
